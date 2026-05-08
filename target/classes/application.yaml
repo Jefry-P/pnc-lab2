@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: lab2-actividad
+
+  jpa:
+    show-sql: false
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  datasource:
+    url: jdbc:postgresql://localhost:5432/pirates
+    username: postgres
+    password: admin
